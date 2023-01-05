@@ -20,4 +20,4 @@ Database Connection window collects following information:
 Moreover **Data Dictionary** window has a button which would export the results to the CSV file. 
 
 ## Demo
-Please review the video demo of the project: 
+Please review the video demo of the project: https://youtu.be/p1-kC-c84M0
