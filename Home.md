@@ -1,9 +1,9 @@
 # Welcome to the Database-initialization-and-display-project!
 
 ## Overview
-This is my database project on C++. The project has UI which consists of two main windows: Database Connection and Data Dictionary. 
+This is my database project on C++. The project has UI which consists of two main windows: **Database Connection** and **Data Dictionary**. 
 
-Database Connection window collects following information: 
+**Database Connection** window collects following information: 
 * Database Server Name
 * Database Name
 * Username
